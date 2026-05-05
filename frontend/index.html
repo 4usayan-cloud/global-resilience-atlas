@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resilience Integrated Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <div class="bg-aurora"></div>
+  <div class="shell">
+    <header>
+      <span class="badge">2019–2030 Window</span>
+      <h1>Resilience Integrated Dashboard</h1>
+      <p>
+        Economic, social, infrastructure, and institutional resilience scores with
+        BSTS + DFM forecasting and z-percentile normalization.
+      </p>
+    </header>
+
+    <section class="grid">
+      <div class="panel controls">
+        <label for="countrySelect">World Bank country</label>
+        <select id="countrySelect"></select>
+
+        <div class="summary" id="summaryCards"></div>
+      </div>
+
+      <div class="charts">
+        <div class="panel chart-panel">
+          <canvas id="chartEconomic"></canvas>
+        </div>
+        <div class="panel chart-panel">
+          <canvas id="chartSocial"></canvas>
+        </div>
+        <div class="panel chart-panel">
+          <canvas id="chartInfrastructure"></canvas>
+        </div>
+        <div class="panel chart-panel">
+          <canvas id="chartInstitutional"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="live-grid">
+      <div class="panel live-card">
+        <h3>Yahoo Finance (FII proxies)</h3>
+        <ul class="live-list" id="yahooList"></ul>
+      </div>
+      <div class="panel live-card">
+        <h3>YouTube (public RSS)</h3>
+        <ul class="live-list" id="youtubeList"></ul>
+      </div>
+      <div class="panel live-card">
+        <h3>Reddit (worldnews)</h3>
+        <ul class="live-list" id="redditList"></ul>
+      </div>
+      <div class="panel live-card">
+        <h3>GDELT (global mentions)</h3>
+        <ul class="live-list" id="gdeltList"></ul>
+      </div>
+      <div class="panel live-card">
+        <h3>Wikipedia pageviews</h3>
+        <ul class="live-list" id="wikiList"></ul>
+      </div>
+      <div class="panel live-card">
+        <h3>CoinGecko (global crypto)</h3>
+        <ul class="live-list" id="coingeckoList"></ul>
+      </div>
+    </section>
+
+    <section class="panel methodology" id="methodology"></section>
+  </div>
+</body>
+</html>
